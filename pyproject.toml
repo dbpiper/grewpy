@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grewpy"
-version = "0.7.1"
+version = "0.7.2"
 readme = "README.md"
 description = "A binding to the Grew software"
 authors = [{name = "bguil", email = "Bruno.Guillaume@loria.fr"}]

@@ -60,8 +60,8 @@ strat s3 { Iter (det) }
         j2 = grs2.json()
         j3 = grs3.json()
         del j1['filename']
-        del j2['filename']
-        del j3['filename']
+        # del j2['filename']
+        # del j3['filename']
 
         self.assertEqual(j1,j2)
         self.assertEqual(j2,j3)
